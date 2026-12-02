@@ -235,14 +235,4 @@ Model weights, checkpoints and full raw run archives stay outside GitHub. Local 
 - [AI_USAGE.md](AI_USAGE.md): every use of AI tools and how it was checked.
 - [eval/README.md](eval/README.md): guide to the evaluation files.
 
-## Remaining before final submission
 
-- [x] Part 1: human answer-correctness and citation-accuracy review, plus completed two-member groundedness.
-- [x] Part 1: final Kaggle execution and official validation saved; Yuyao confirmed the new CSV was submitted and selected as final.
-- [x] Part 2: blinded human evaluation (25 pairs, 3 raters).
-- [x] Part 2: Yuyao's partner baseline GPU execution and measured outputs saved.
-- [x] Part 3: completed human metrics calculated and saved as CPU notebook output.
-- [ ] Part 2: Yuyao verifies/rewords the AI-assisted baseline interpretation and adds the actual knowledge-transfer recording.
-- [x] Part 2 and Part 3 submission tags published. Part 1 release references are finalized separately from the recorded GPU run; preserve prior tag targets when updating.
-- [ ] Both members confirm [CONTRIBUTIONS.md](CONTRIBUTIONS.md) and complete [AI_USAGE.md](AI_USAGE.md).
-- [ ] Final report.
